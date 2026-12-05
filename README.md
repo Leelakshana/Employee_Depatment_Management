@@ -158,4 +158,3 @@ Important Security Note
 The current source code permits all HTTP requests in its security configuration, and the login controller compares the submitted password directly with the stored password. This is suitable only for understanding/testing the current implementation and is not production-ready authentication. Before deploying, implement password hashing, proper authentication/authorization, and restrict access to protected endpoints. Keep database credentials out of source control.
 Current Archive Limitations
 - The frontend folder in the supplied ZIP is incomplete and does not include package.json, so frontend installation and startup commands cannot be verified.
-- The SQL dump is labelled for siwms_db, while the backend configuration points to employee_db1. Confirm the correct database backup before importing any SQL file.
